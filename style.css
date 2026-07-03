@@ -1,0 +1,223 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+
+
+/* --------container grid-----------*/
+
+
+#container{
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+    gap: 30px;
+    grid-template-areas: 
+    'header header'
+    'main main'
+    'footer footer' 
+    ;
+
+}
+
+/*------cabeçario header------*/
+
+header{
+    grid-area: header;
+    background-color: #73b2f1;
+    padding: 5px;
+    margin: 5px;
+    text-align: center;
+    
+    height: 50px;
+}
+
+/*------menu das paginas------*/
+
+
+#menu1{
+    height: 50px;
+  background-color: #73b2f1;
+  padding: 5px;
+    text-align: center;
+ list-style-type: none;
+    font-size: larger;
+    a{text-decoration: none};
+    }
+
+
+
+    #menu1 li{
+        
+        display: inline;
+
+
+    }
+
+    #menu1 li a{
+        color:black
+        
+    }
+
+    #menu1 a:hover{
+        color: white;
+    }
+
+    /*------para não mostar a pagina no menu------*/
+    .paginamenu{
+        display: none;
+    }
+
+/*------conteudo principal------*/
+main{
+      
+     padding: 20px;
+    margin-bottom: 20px;
+    background: #c2cdd4;
+    text-align: justify;
+    grid-area: main;
+    margin: 10px;
+    
+}
+main h2{
+    gap: 20px;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 1px, rgb(51, 51, 51) 0px 0px 0px 1px;
+    border-bottom: 1px dotted gray;
+     padding: 10px;
+    margin-bottom: 10px;
+    background: #73b2f1;
+    text-align: justify;
+    text-align: center;
+}
+main p{
+    text-align: center;
+}
+
+
+
+
+/*-----rodape da pagina-----*/
+footer{
+    grid-area: footer;
+     text-align: center;
+    padding: 15px;
+    background:  #89b1da;
+    color: black;
+    margin: 5px;
+}
+
+.geral{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.geral h1{
+    text-align: center;
+}
+
+.geral p{
+    font-size: 1.5rem;
+}
+
+.card{
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px, rgb(51, 51, 51) 0px 0px 0px 3px;
+    justify-content: center;
+    background-color: #73b2f1;
+    margin: 70px;
+    width: 800px;
+    height: 650px;
+    border-radius: 10px;
+}
+
+
+.card img{
+    margin-right: auto;
+    margin-left: auto;
+    display: block;
+    border-radius: 10px;
+    width: 350px;
+
+
+}
+
+.containerContato{
+    margin-top: 100px;
+    margin-left: auto;
+    margin-right: auto;
+    background:#73b2f1;
+    width:420px;
+    padding:30px;
+    border-radius:10px;
+      box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px, rgb(51, 51, 51) 0px 0px 0px 3px;
+    
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+label{
+    width:100%;
+    text-align:center;
+    margin-top:12px;
+    margin-bottom:5px;
+    font-weight:bold;
+}
+
+/* Campos menores */
+.campo-pequeno{
+    width:250px;
+    padding:10px;
+    border:1px solid #bbb;
+    border-radius:5px;
+}
+
+/* Campo maior */
+.campo-grande{
+    width:100%;
+    height:120px;
+    padding:10px;
+    border:1px solid #bbb;
+    border-radius:5px;
+    resize:none;
+}
+
+#contador{
+    width:100%;
+    text-align:right;
+    color:#666;
+    margin-top:5px;
+}
+
+button{
+    width:180px;
+    padding:10px;
+    margin-top:20px;
+    border:none;
+    border-radius:5px;
+    background:#007BFF;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#0056b3;
+}
+
+#sucesso{
+    margin-top:20px;
+    color:green;
+    font-weight:bold;
+}
+
+.oculto{
+    display:none;
+}
